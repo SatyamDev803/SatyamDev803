@@ -11,7 +11,7 @@ Founding AI Engineer at técrave. I build real-time AI systems that hold up in p
 
 ## Highlights
 
-I lead a 4-engineer team on aperture's AI voice interviewer (4,500+ interviews, 20+ enterprise clients):
+I lead the engineering team on aperture's AI voice interviewer (4,500+ interviews, 20+ enterprise clients):
 
 - **99.8%** of started interviews complete, on a Gemini Live voice session layer with a recovery-ladder state machine
 - Stored recordings rose from **74% to 99%** after a dual-path audio pipeline and an S3, Lambda, FFmpeg transcode pipeline
