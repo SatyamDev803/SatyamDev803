@@ -16,6 +16,7 @@ I lead the engineering team on aperture's AI voice interviewer (4,500+ interview
 - **99.8%** of started interviews complete, on a Gemini Live voice session layer with a recovery-ladder state machine
 - Stored recordings rose from **74% to 99%** after a dual-path audio pipeline and an S3, Lambda, FFmpeg transcode pipeline
 - Two-pass LLM evaluation engine (evidence, then STAR scoring) with **28** prompt-injection guardrail patterns
+- Production AWS as code with Terraform (auto-scaling cluster, audit logging, threat detection in **3** regions), with **45** alert rules paging on-call and test-gated deploys with automatic rollback
 
 ## Research
 
