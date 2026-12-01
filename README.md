@@ -17,6 +17,14 @@ Core engineer on aperture's AI interview platform (20+ enterprise clients):
 - Stored recordings rose from **74% to 99%** after a dual-path audio pipeline and an S3, Lambda, FFmpeg transcode pipeline
 - Two-pass LLM evaluation engine (evidence, then STAR scoring) with **28** prompt-injection guardrail patterns
 
+## Research
+
+**[duplexresume](https://github.com/SatyamDev803/duplexresume)**: resuming a full-duplex speech language model after a dropped connection ([preprint](https://github.com/SatyamDev803/duplexresume/blob/main/paper/duplexresume.pdf), [DOI](https://doi.org/10.5281/zenodo.24713103))
+
+- Exact KV-cache save and restore for NVIDIA PersonaPlex 7B: reconnects in **31 ms** instead of 677 ms, and **0 of 154** restored sessions greeted the user again (vs 97 of 100 restarts)
+- A hybrid that restores the cache and adds a fact summary kept **58%** of early facts after the model's memory window, on par with a text summary (56%)
+- 333 sessions on A100 GPUs (21 GPU hours), with the code and every run record open
+
 ## Projects
 
 | Project | What it is | Stack |
